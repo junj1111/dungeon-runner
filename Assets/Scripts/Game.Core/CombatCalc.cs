@@ -12,4 +12,9 @@ namespace Game.Core
             return atk;
         }
     }
+
+    // 안쓰는 공식 겁나 많음
+    //
+    //ㅇㅁㅈㅇㅈㅁㅇㅈㅁㅇㅈㅁㅇㅁ
+    //
 }
